@@ -1,18 +1,6 @@
 name: Build Docker Images
 
-on:
-  push:
-    branches:
-      - main
-      - alpha
-      - beta
-    tags:
-      - v*
-  pull_request:
-    branches:
-      - main
-  workflow_dispatch:
-
+on: workflow_dispatch
 jobs:
   build:
     name: Build Docker Images
